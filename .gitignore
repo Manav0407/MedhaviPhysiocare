@@ -1,0 +1,24 @@
+# Dependencies
+**/node_modules/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.example.*
+
+# Generated build and test output
+**/dist/
+**/build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local browser testing artifacts
+.playwright-mcp/
+
+# Operating system files
+.DS_Store
+Thumbs.db
